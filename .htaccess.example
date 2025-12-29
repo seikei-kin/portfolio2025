@@ -1,0 +1,16 @@
+# Basic認証の設定ファイル例
+# 本番環境では、AuthUserFileのパスを実際のサーバーの絶対パスに変更してください
+
+AuthType Basic
+AuthName "Portfolio - Please Enter Password"
+AuthUserFile /path/to/your/server/.htpasswd
+Require valid-user
+
+# 静的ファイル（画像、CSS、JS）への直接アクセスを許可
+<FilesMatch "\.(jpg|jpeg|png|gif|css|js|ico|svg|woff|woff2|ttf|eot)$">
+    Require all granted
+</FilesMatch>
+
+# ディレクトリ一覧表示を無効化
+Options -Indexes
+

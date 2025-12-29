@@ -1,0 +1,8 @@
+# バージョン3: FilesMatchを削除した最小構成
+<IfModule mod_auth_basic.c>
+AuthType Basic
+AuthName "Portfolio - Please Enter Password"
+AuthUserFile /home/seikei-kin/www/portfolio2025/.htpasswd
+Require valid-user
+</IfModule>
+

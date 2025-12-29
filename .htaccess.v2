@@ -1,0 +1,6 @@
+# バージョン2: より基本的な構文
+AuthType Basic
+AuthName "Portfolio Access"
+AuthUserFile /home/seikei-kin/www/portfolio2025/.htpasswd
+Require valid-user
+

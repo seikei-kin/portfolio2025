@@ -1,0 +1,8 @@
+# テスト用の.htaccess（シンプル版）
+# このファイルを.htaccessにリネームしてテストしてください
+
+AuthType Basic
+AuthName "Portfolio - Please Enter Password"
+AuthUserFile /home/seikei-kin/www/portfolio2025/.htpasswd
+Require user seikei-kin
+
